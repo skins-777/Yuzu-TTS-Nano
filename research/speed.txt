@@ -1,0 +1,23 @@
+Yuzu-TTS Nano warm CPU benchmark
+AMD Ryzen 7 5700X, Windows x64, Python 3.12.14, PyTorch 2.8.0+cu126, NumPy 2.3.5
+One CPU thread per model, 24000 Hz, seed 106, default pronunciation
+72 prompts per pass after four warm-up calls. No file I/O or model loading timed.
+Separate Python processes took turns. The earlier build ran first on odd passes.
+
+Pruned release
+Archive SHA-256  f5a7478e1d9aad0ff07c5adaafc51dbab9ba4599b2b30365a8731b737d2cc894
+Pass 1  174.06 s of audio in 2.648186 s  65.73x real time
+Pass 2  174.06 s of audio in 2.548258 s  68.31x real time
+Pass 3  174.06 s of audio in 2.616933 s  66.51x real time
+Pass 4  174.06 s of audio in 2.657701 s  65.49x real time
+Pass 5  174.06 s of audio in 4.038607 s  43.10x real time
+Median  2.648186 s  65.73x real time
+
+Before pruning
+Archive SHA-256  c5012999ca88b84730eb5bd9c45540d9a4b12dc25826306fd9b23737487b6688
+Pass 1  174.06 s of audio in 2.758445 s  63.10x real time
+Pass 2  174.06 s of audio in 2.576957 s  67.54x real time
+Pass 3  174.06 s of audio in 2.555935 s  68.10x real time
+Pass 4  174.06 s of audio in 2.708220 s  64.27x real time
+Pass 5  174.06 s of audio in 3.092619 s  56.28x real time
+Median  2.708220 s  64.27x real time
